@@ -106,8 +106,7 @@ jupyter lab
 
 ## License
 
-This project is for educational and research purposes.
-MIT License
+MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
