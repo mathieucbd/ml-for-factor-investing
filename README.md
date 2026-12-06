@@ -1,6 +1,6 @@
 # ML for Factor Investing
 
-Practical implementation in Python of the book *Machine Learning for Factor Investing*, written by Guillaume Coqueret and Tony Guida.
+This repo reworks the methods of Guillaume Coqueret and Tony Guida's *Machine Learning for Factor Investing* as Python notebooks, chapter by chapter: data and factors, penalized regressions, trees, neural networks, SVMs, Bayesian methods, validation, ensembles, backtesting, interpretability, causality, unsupervised and reinforcement learning.
 
 ## Project Structure
 
@@ -37,47 +37,13 @@ ml-for-factor-investing/
 
 ## Setup
 
-### Prerequisites
-
-- Python 3.10+
-- Virtual environment (recommended)
-- [uv](https://github.com/astral-sh/uv) package manager (optional, for faster installation)
-
-### Installation
-
-1. Clone the repository:
 ```bash
 git clone https://github.com/mathieucbd/ml-for-factor-investing.git
 cd ml-for-factor-investing
+uv sync
 ```
 
-2. Create and activate virtual environment:
-```bash
-python -m venv .venv
-.venv\Scripts\Activate.ps1  # Windows PowerShell
-# or
-source .venv/bin/activate    # Linux/Mac
-```
-
-3. Install dependencies:
-```bash
-# Using pip
-pip install -e .
-
-# Or using uv for faster installation (recommended)
-uv pip install -e .
-```
-
-This will install all required packages including:
-- Data science: pandas, numpy, matplotlib, seaborn
-- Machine learning: scikit-learn, xgboost, tensorflow, keras
-- Bayesian methods: pymc, numpyro, arviz, bartz
-- Interpretability: lime, shap, dalex
-- Optimization: scikit-optimize, cvxopt
-- Data access: fredapi
-- And more (see pyproject.toml for full list)
-
-### Data
+## Data
 
 The project requires data files in the `data/raw/` directory:
 
